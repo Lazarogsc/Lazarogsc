@@ -1,4 +1,4 @@
-# Hi 👋, I'm Herbert Souza
+# Hi 👋, I'm Lazaro Costa
 
 🚀 **Data & Backend Developer | Python & SQL**  
 🇧🇷 Brazil
@@ -56,15 +56,6 @@ I also explore **backend development with Django and frontend with Next.js**, ap
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 ![Insomnia](https://img.shields.io/badge/Insomnia-5849BE?style=for-the-badge&logo=insomnia)
----
-
-## 📊 GitHub Stats
-
-<p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Lazarogsc&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lazarogsc&layout=compact&theme=tokyonight&langs_count=8" />
-</p>
-
 ---
 
 ## 🚀 Philosophy
