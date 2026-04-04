@@ -20,7 +20,7 @@ I also explore **backend development with Django and frontend with Next.js**, ap
     <img src="https://img.shields.io/badge/Instagram-@lazaro.gsc-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
   <a href="https://www.linkedin.com/in/l%C3%A1zaro-costa-01488719a/">
-    <img src="https://img.shields.io/badge/LinkedIn-L%C3%A1zaro%20Costa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Lazaro%20Costa-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
